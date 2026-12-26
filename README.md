@@ -28,7 +28,7 @@ Double click `index.html` to preview it.
 
 - No em dashes. Short plain sentences.
 - Do not name the end client on SAGA work.
-- Internship work stays general: no company, client or project details.
+- Lease Analytics: the name and general work are fine. No clients, locations or details of the 3D model project.
 - Collegiate Racing Series photos keep their credit line.
 
 Type is Archivo (SIL Open Font License).
