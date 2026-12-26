@@ -29,7 +29,7 @@ Double click `index.html` to preview it.
 
 - No em dashes. Short plain sentences.
 - Links to other sites and PDFs get `target="_blank" rel="noopener"` so the portfolio stays open.
-- Do not name the end client on SAGA work.
+- Do not name the end client on Saga Machine Co. work.
 - Lease Analytics: the name and general work are fine. No clients, locations or details of the 3D model project.
 - Collegiate Racing Series photos keep their credit line.
 
