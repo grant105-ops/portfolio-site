@@ -13,6 +13,7 @@ assets/css/site.css     all styling, colours at the top
 assets/js/site.js       the project filters
 assets/img/             photos in 480, 800 and 1200 px WebP
 assets/img/line/        line drawings of the parts
+assets/img/logo/        logos in the experience timeline
 assets/*.pdf            resume and portfolio PDF
 ```
 

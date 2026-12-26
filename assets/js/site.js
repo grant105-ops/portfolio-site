@@ -5,5 +5,5 @@ bar.addEventListener('click', e => {
   const f = e.target.dataset.f;
   if (f === undefined) return;
   bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === e.target));
-  tiles.forEach(t => { t.hidden = f && t.dataset.g !== f; });
+  tiles.forEach(t => { t.hidden = f && !t.dataset.g.includes(f); });
 });
